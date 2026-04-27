@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SURURIM（スルリム）| 科学が証明するボディ革命</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #e11d48, #fb7185);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-premium-dark {
+            background-color: #1c1917; /* 石のような深い黒茶 */
+        }
+        .cta-bounce {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-10px);}
+            60% {transform: translateY(-5px);}
+        }
+        .loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #e11d48;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero / Top Section -->
+    <section class="relative min-h-[80vh] flex flex-col justify-center overflow-hidden bg-stone-50">
+        <div id="heroImageContainer" class="absolute inset-0 z-0">
+            <div id="imageLoader" class="absolute inset-0 flex flex-col items-center justify-center bg-gray-100 z-10">
+                <div class="loader"></div>
+                <p class="text-xs text-gray-400 mt-4">最先端の美を生成中...</p>
+            </div>
+            <img id="heroImage" alt="悩む女性のイメージ" class="hidden w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 px-6 max-w-screen-md mx-auto w-full">
+            <p class="text-red-600 font-bold tracking-tighter mb-2">10年間無事故・症例15万人</p>
+            <h1 class="text-4xl md:text-5xl font-900 leading-tight mb-6">
+                その努力、<br>
+                <span class="text-gradient underline decoration-red-200">「固い脂肪」</span>が<br>
+                邪魔していませんか？
+            </h1>
+            <p class="text-gray-600 text-sm md:text-base mb-8 max-w-[80%]">
+                ダイエットを頑張っているのに、二の腕と太ももだけ全然変わらない。結局スタイルもよく見えない...そんな「報われない努力」は、もうおしまいです。
+            </p>
+            <div class="inline-block bg-black text-white px-6 py-3 rounded-full font-bold text-sm tracking-widest">
+                K-BEAUTY SCIENTIFIC APPROACH
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-screen-md mx-auto">
+        
+        <!-- Problem Section -->
+        <section class="py-20 px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl font-bold mb-4 italic">なぜ、そこだけ落ちないのか。</h2>
+                <div class="w-16 h-1 bg-red-600 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-8">
+                <div class="relative group">
+                    <img src="http://googleusercontent.com/image_generation_content/1" alt="30代女性が太ももをつまんでいる" class="w-full h-64 object-cover rounded-3xl shadow-lg">
+                    <div class="absolute inset-0 bg-black/40 rounded-3xl flex items-center justify-center p-6 text-center">
+                        <p class="text-white font-bold text-lg">
+                            つまめる「固い脂肪」は、<br>通常のダイエットでは届かない。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-red-50 p-8 rounded-3xl border border-red-100">
+                    <h3 class="font-bold text-red-600 mb-4 flex items-center gap-2">
+                        <span class="text-2xl">⚠️</span> 見た目の満足感を奪う正体
+                    </h3>
+                    <ul class="space-y-4 text-sm leading-relaxed text-gray-700">
+                        <li>・二の腕や太もものラインが崩れ、オシャレが楽しめない。</li>
+                        <li>・頑張っているのに変化が出ず、心が折れそう。</li>
+                        <li>・結局、全体のスタイルが悪く見えてしまう。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Introduction with Dynamic Stats -->
+        <section class="py-20 bg-premium-dark text-white rounded-t-[3rem]">
+            <div class="px-6 text-center mb-16">
+                <div class="inline-block border border-white/30 px-4 py-1 rounded mb-4 text-[10px] tracking-widest">WORLD CLASS PERFORMANCE</div>
+                <h2 class="text-3xl font-bold mb-6">韓国が熱狂した<br>独自開発フォーミュラ</h2>
+                <p class="text-gray-400 text-sm">美容大国・韓国で治験検証を重ねた、本物のアプローチ。</p>
+            </div>
+
+            <div class="px-6 mb-16">
+                <img src="http://googleusercontent.com/image_generation_content/0" alt="SURURIM 製品ボトル" class="w-full h-auto rounded-3xl shadow-2xl mb-10 border-4 border-white/10">
+                
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white/10 p-6 rounded-2xl backdrop-blur-md">
+                        <p class="text-[10px] text-gray-400 mb-1">症例実績</p>
+                        <p class="text-2xl font-bold">15万人</p>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-2xl backdrop-blur-md">
+                        <p class="text-[10px] text-gray-400 mb-1">安全性</p>
+                        <p class="text-2xl font-bold italic">10年間無事故</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Points: Updated with User Data -->
+            <div class="px-6 space-y-12 pb-10">
+                <div class="flex gap-6 items-start">
+                    <div class="bg-red-600 text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 font-black">01</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">圧倒的な即効性</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            わずか<span class="text-white font-bold">1〜3回の使用</span>で身体の芯から変化を予感。使用から<span class="text-white font-bold text-lg">1週間後</span>、鏡に映るラインの変化にあなたは驚くはずです。
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                    <div class="bg-red-600 text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 font-black">02</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">巡りを変える美容成分</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            韓国独自成分が<span class="text-white font-bold">むくみ改善・代謝アップ</span>を強力サポート。ただ細くするだけでなく、内側から巡る、溜め込まないカラダへ作り替えます。
+                        </p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                    <div class="bg-red-600 text-white w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 font-black">03</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2">リバウンドを防ぐ根本ケア</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            「固い脂肪」をターゲットにした根本解決により、一時的なスッキリ感で終わらせません。理想のスタイルを維持し続けるための持続力を。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefit / Liberation Section -->
+        <section class="py-24 px-6 text-center">
+            <h2 class="text-3xl font-bold mb-10">
+                あなたの努力が<br>
+                <span class="text-red-600 italic">「正しく」</span>報われる。
+            </h2>
+            <p class="text-gray-600 text-sm mb-12 leading-relaxed">
+                もう、ダイエットに怯えて自分を責める必要はありません。<br>
+                SURURIMが、あなたをダイエットの呪縛から解放します。
+            </p>
+
+            <div class="flex flex-col gap-8 items-center mb-12">
+                <div class="w-full">
+                    <img src="http://googleusercontent.com/image_generation_content/4" alt="自信に満ちた女性のボディライン" class="w-full h-80 object-cover rounded-3xl shadow-xl">
+                </div>
+                <div class="bg-stone-50 p-8 rounded-3xl w-full text-left">
+                    <h4 class="font-bold text-lg mb-4 flex items-center gap-2">
+                        <span class="text-red-600">✔</span> これからのあなたを待つ未来
+                    </h4>
+                    <ul class="space-y-3 text-sm text-gray-700">
+                        <li>・ノースリーブやタイトな服が着こなせる。</li>
+                        <li>・毎朝の鏡チェックが楽しみに変わる。</li>
+                        <li>・「痩せなきゃ」というストレスから解放される。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Proof -->
+        <section class="py-20 px-6 bg-stone-100 rounded-b-[3rem]">
+            <div class="text-center mb-12">
+                <h3 class="text-xl font-bold italic">REAL CHANGE</h3>
+            </div>
+            <div class="flex gap-4 items-center">
+                <div class="flex-1">
+                    <div class="bg-white p-2 rounded-2xl shadow-sm">
+                        <img src="http://googleusercontent.com/image_generation_content/3" alt="使用前" class="w-full h-64 object-cover rounded-xl">
+                        <p class="text-[10px] text-center mt-2 text-gray-400 uppercase tracking-widest">Before</p>
+                    </div>
+                </div>
+                <div class="text-red-600 font-bold">▶︎</div>
+                <div class="flex-1">
+                    <div class="bg-white p-2 rounded-2xl shadow-sm border-2 border-red-500">
+                        <img src="http://googleusercontent.com/image_generation_content/4" alt="使用後" class="w-full h-64 object-cover rounded-xl">
+                        <p class="text-[10px] text-center mt-2 text-red-500 font-bold uppercase tracking-widest">1 Week After</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-[10px] text-center mt-8 text-gray-400">※使用感には個人差があります。適切なケアと生活習慣を併用した結果です。</p>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="py-28 px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4 italic">NEXT IS YOU.</h2>
+            <p class="text-gray-500 text-sm mb-12">あなたの身体で、この変化を証明してください。</p>
+            
+            <button class="cta-bounce w-full max-w-md py-6 rounded-full text-white text-xl font-bold cta-gradient shadow-2xl flex flex-col items-center justify-center mx-auto">
+                <span>今すぐ理想のラインを体験する</span>
+                <span class="text-xs opacity-80 mt-1 font-normal">送料無料・特別キャンペーン価格</span>
+            </button>
+            
+            <div class="mt-12 text-[10px] text-gray-400 space-y-2">
+                <p>10年間無事故 / 15万人症例データ / 韓国独自開発</p>
+                <p>© 2024 SURURIM GLOBAL PROJECT.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating CTA for Desktop/Mobile -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="bg-black text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform">
+            <span class="text-xs font-bold text-center leading-none">公式<br>SHOP</span>
+        </button>
+    </div>
+
+    <script>
+        const apiKey = "";
+        // 鏡の前で悩み、鏡を覗き込む30代日本人女性のイメージ
+        const modelPrompt = "A cinematic, advertising portrait of a worried Japanese woman in her 30s standing in front of a minimalist high-end white bathroom mirror, touching her arms and looking concerned about her body shape. Soft natural morning light, premium aesthetic, shallow depth of field, 4k high-resolution photo.";
+        
+        async function fetchImage() {
+            const imgElement = document.getElementById('heroImage');
+            const loader = document.getElementById('imageLoader');
+            const errorView = document.getElementById('imageError');
+            
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/imagen-4.0-generate-001:predict?key=${apiKey}`;
+            const payload = {
+                instances: { prompt: modelPrompt },
+                parameters: { sampleCount: 1 }
+            };
+
+            const retryDelays = [1000, 2000, 4000, 8000, 16000];
+            
+            for (let attempt = 0; attempt <= retryDelays.length; attempt++) {
+                try {
+                    const response = await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
+                    const result = await response.json();
+                    
+                    if (result.predictions && result.predictions[0]?.bytesBase64Encoded) {
+                        imgElement.src = `data:image/png;base64,${result.predictions[0].bytesBase64Encoded}`;
+                        imgElement.onload = () => {
+                            loader.classList.add('hidden');
+                            imgElement.classList.remove('hidden');
+                        };
+                        return;
+                    } else {
+                        throw new Error('Invalid response');
+                    }
+
+                } catch (e) {
+                    if (attempt === retryDelays.length) {
+                        loader.classList.add('hidden');
+                        console.error("Final generation failed", e);
+                    } else {
+                        await new Promise(resolve => setTimeout(resolve, retryDelays[attempt]));
+                    }
+                }
+            }
+        }
+
+        window.onload = fetchImage;
+    </script>
+</body>
+</html>
